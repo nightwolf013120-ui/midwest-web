@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern, affordable websites for local businesses. Get a professional website built to help your business grow.">
+  <title>Midwest Web Sales | Websites That Work</title>
+  <style>
+    :root{--ink:#101827;--muted:#64748b;--blue:#3563f6;--blue2:#2449c7;--pale:#f3f6ff;--line:#e5eaf2;--white:#fff;--green:#16a078}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:-.6px;font-size:1.15rem}.brand span{color:var(--blue)}
+    .links{display:flex;align-items:center;gap:27px;color:#475569;font-size:.94rem}.links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:13px 19px;background:var(--blue);color:white;font-weight:700;cursor:pointer;transition:.2s}
+    .btn:hover{background:var(--blue2);transform:translateY(-1px)}.btn.light{background:white;color:var(--ink);border:1px solid var(--line)}
+    .hero{padding:94px 0 86px;background:radial-gradient(ellipse at 80% 15%,#e2eaff 0,transparent 35%),linear-gradient(180deg,#f8faff,#fff)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.76rem}
+    h1{font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.04;letter-spacing:-3px;margin:17px 0 22px;max-width:680px}
+    .hero p{font-size:1.12rem;color:var(--muted);max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+    .proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:32px;color:#526174;font-size:.88rem}.proof b{color:var(--ink)}
+    .mockup{background:#fff;border:1px solid #dce4f2;border-radius:18px;padding:13px;box-shadow:0 28px 75px #223b741c;transform:rotate(1.5deg)}
+    .browser{height:27px;display:flex;align-items:center;gap:6px;padding-left:7px}.dot{width:7px;height:7px;border-radius:50%;background:#d4dbea}
+    .screen{background:#f5f7ff;border-radius:11px;padding:25px;min-height:340px}.screenbar{display:flex;justify-content:space-between;align-items:center;font-size:.7rem;font-weight:800}
+    .screenhero{margin-top:32px;background:#dce7ff;border-radius:10px;padding:25px}.screenhero h3{font-size:1.65rem;line-height:1.15;margin:0 0 10px;max-width:230px}.screenhero p{font-size:.75rem;margin:0;color:#53627c}.screenbtn{margin-top:17px;background:var(--blue);color:#fff;border-radius:5px;padding:8px 12px;display:inline-block;font-size:.65rem;font-weight:800}
+    .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.tile{height:65px;border-radius:7px;background:linear-gradient(135deg,#c9d8ff,#edf2ff)}.tile:nth-child(2){background:linear-gradient(135deg,#c8eee4,#eefaf6)}.tile:nth-child(3){background:linear-gradient(135deg,#ffe0c5,#fff4e9)}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-1.5px;line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:15px;padding:25px;background:white}.icon{width:42px;height:42px;border-radius:11px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:1.2rem;font-weight:900}.card h3{margin:17px 0 7px}.card p{color:var(--muted);margin:0;font-size:.94rem}
+    .soft{background:#f7f9fd}.price{font-size:2rem;font-weight:850;letter-spacing:-1px;margin:15px 0 2px}.price small{font-size:.85rem;color:var(--muted);font-weight:500;letter-spacing:0}.plan{position:relative}.plan.featured{border:2px solid var(--blue);box-shadow:0 15px 40px #3563f61a}.tag{position:absolute;right:17px;top:17px;background:#eaf0ff;color:var(--blue);font-size:.68rem;font-weight:850;padding:5px 9px;border-radius:20px}
+    .plan ul{padding-left:19px;color:#526174;font-size:.9rem;min-height:118px}.plan li{margin:7px 0}.plan .btn{width:100%;margin-top:10px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:step}.step:before{counter-increment:step;content:"0" counter(step);font-size:2rem;font-weight:850;color:#c4d2ff}.step h3{margin:8px 0}.step p{color:var(--muted);margin:0}
+    .cta{background:var(--ink);color:#fff;border-radius:20px;padding:52px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:2.25rem;line-height:1.15;letter-spacing:-1px;margin:0 0 9px}.cta p{color:#b7c2d4;margin:0}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.contact-copy p{color:var(--muted)}form{display:grid;gap:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}input,select,textarea{width:100%;border:1px solid #dbe2ed;border-radius:9px;padding:13px 14px;font:inherit;background:white;color:var(--ink)}textarea{min-height:120px;resize:vertical}label{font-size:.82rem;font-weight:700;display:grid;gap:6px}.form-note{font-size:.78rem;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 0}.mockup{max-width:540px;margin:auto}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:22px}.cta{padding:35px;display:block}.cta .btn{margin-top:22px}.links{gap:13px}.links a:not(.btn){display:none}}
+    @media(max-width:480px){h1{letter-spacing:-2px}.two{grid-template-columns:1fr}.nav{height:66px}.links .btn{padding:10px 12px;font-size:.82rem}.screen{padding:17px;min-height:300px}.cta h2{font-size:1.8rem}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top">MIDWEST WEB SALES<span>.</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">How it works</a><a class="btn" href="#contact">Get a free quote</a></nav>
+</div></header>
+<main id="top">
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Websites for ambitious local businesses</div>
+      <h1>Your business deserves a website that works.</h1>
+      <p>We create clean, modern websites that help local businesses look professional, earn trust, and turn visitors into customers.</p>
+      <div class="actions"><a class="btn" href="#contact">Let's build your website&nbsp; →</a><a class="btn light" href="#services">Explore services</a></div>
+      <div class="proof"><span>✓ <b>Made for mobile</b></span><span>✓ <b>Clear pricing</b></span><span>✓ <b>Personal service</b></span></div>
+    </div>
+    <div class="mockup"><div class="browser"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="screen">
+      <div class="screenbar"><span>YOUR BUSINESS</span><span>HOME　 SERVICES　 CONTACT</span></div>
+      <div class="screenhero"><h3>Make a great first impression.</h3><p>A beautiful online home for your business starts here.</p><span class="screenbtn">GET STARTED</span></div>
+      <div class="tiles"><div class="tile"></div><div class="tile"></div><div class="tile"></div></div>
+    </div></div>
+  </div></section>
+  <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Everything you need to get online</h2><p>Whether you're starting from scratch or ready for a refresh, we can help build an online presence that fits your business.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">✦</div><h3>Custom website design</h3><p>A polished design that reflects your business, your services, and the customers you want to reach.</p></article>
+      <article class="card"><div class="icon">↗</div><h3>Mobile-friendly builds</h3><p>A responsive layout that is easy to use on phones, tablets, and desktop computers.</p></article>
+      <article class="card"><div class="icon">◎</div><h3>Updates & improvements</h3><p>Need new photos, updated services, or a fresh look? Ask about ongoing website support.</p></article>
+    </div>
+  </div></section>
+  <section class="soft" id="pricing"><div class="wrap"><div class="section-head"><div class="eyebrow">Straightforward options</div><h2>Website packages</h2><p>Starting prices are examples. Every project gets a custom quote before work begins.</p></div>
+    <div class="cards">
+      <article class="card plan"><h3>Starter</h3><p>For a simple, professional online presence.</p><div class="price">From $299</div><ul><li>One-page website</li><li>Mobile-friendly layout</li><li>Contact information</li><li>One revision round</li></ul><a class="btn light" href="#contact">Ask about Starter</a></article>
+      <article class="card plan featured"><span class="tag">POPULAR</span><h3>Business</h3><p>For businesses ready to showcase more.</p><div class="price">From $599</div><ul><li>Up to five pages</li><li>Services and about sections</li><li>Contact form setup</li><li>Two revision rounds</li></ul><a class="btn" href="#contact">Ask about Business</a></article>
+      <article class="card plan"><h3>Custom</h3><p>For unique goals and special features.</p><div class="price">Let's talk</div><ul><li>Custom page count</li><li>Special features as agreed</li><li>Design tailored to your brand</li><li>Project-specific quote</li></ul><a class="btn light" href="#contact">Request a custom quote</a></article>
+    </div>
+    <p class="form-note" style="text-align:center;margin-top:20px">Domain names, hosting, paid tools, and ongoing maintenance may be additional. Final scope and price are agreed in writing.</p>
+  </div></section>
+  <section id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple from start to launch</div><h2>How it works</h2><p>A clear process keeps your project moving and makes sure the finished site fits your business.</p></div>
+    <div class="steps"><article class="step"><h3>Tell us about your business</h3><p>Share your goals, services, preferred style, and the information customers need to know.</p></article><article class="step"><h3>We design and build</h3><p>We put together your website and give you a chance to review it and request agreed changes.</p></article><article class="step"><h3>Review and launch</h3><p>After approval, we help prepare your website for publishing and handoff.</p></article></div>
+  </div></section>
+  <section><div class="wrap"><div class="cta"><div><h2>Ready to look your best online?</h2><p>Tell us what your business needs. We'll talk through the next step.</p></div><a class="btn" href="#contact">Get your free quote&nbsp; →</a></div></div></section>
+  <section id="contact"><div class="wrap contact-grid"><div class="contact-copy"><div class="eyebrow">Let's talk</div><h2 style="font-size:2.5rem;line-height:1.1;letter-spacing:-1px">Let's build something great.</h2><p>Tell us a little about your project. We'll follow up to discuss what you need and provide a quote.</p><p><b>Email:</b> wtvastra999@gmail.com<br><b>Service area:</b> Hartland, WI and surrounding communities</p><p class="form-note">Replace the sample email and business details with your real contact information before publishing.</p></div>
+    <form id="quoteForm" action="https://formsubmit.co/wtvastra999@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Midwest Web Sales website quote request">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <div class="two"><label>Your name<input name="name" placeholder="Name" required></label><label>Business name<input name="business" placeholder="Business name"></label></div>
+      <div class="two"><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label><label>Phone (optional)<input name="phone" type="tel" placeholder="(555) 555-5555"></label></div>
+      <label>What kind of website do you need?<select name="package"><option>I'm not sure yet</option><option>Starter website</option><option>Business website</option><option>Custom website</option><option>Website redesign</option></select></label>
+      <label>Tell us about your project<textarea name="details" placeholder="What does your business do, and what would you like your website to include?"></textarea></label>
+      <button class="btn" type="submit">Send quote request&nbsp; →</button>
+      <div class="form-note">Form submissions are sent to wtvastra999@gmail.com through FormSubmit. The first submission may require you to confirm the email address with FormSubmit before delivery is activated.</div>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Midwest Web Sales. All rights reserved.</span><span>Websites built to move your business forward.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
